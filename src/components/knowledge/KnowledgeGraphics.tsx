@@ -14,7 +14,7 @@ const glow = (id: string, accent: string) => (
   </defs>
 );
 
-export const InfrastructureGraphic: React.FC<GraphicProps> = ({ accent = '#6366f1', className = '' }) => (
+export const InfrastructureGraphic: React.FC<GraphicProps> = ({ accent = '#ef4444', className = '' }) => (
   <svg viewBox="0 0 120 120" className={className} aria-hidden>
     {glow('infra', accent)}
     <rect x="20" y="30" width="80" height="50" rx="6" fill="none" stroke="url(#grad-infra)" strokeWidth="1.5" opacity="0.6" />
@@ -31,7 +31,7 @@ export const InfrastructureGraphic: React.FC<GraphicProps> = ({ accent = '#6366f
   </svg>
 );
 
-export const SecurityGraphic: React.FC<GraphicProps> = ({ accent = '#a855f7', className = '' }) => (
+export const SecurityGraphic: React.FC<GraphicProps> = ({ accent = '#e11d48', className = '' }) => (
   <svg viewBox="0 0 120 120" className={className} aria-hidden>
     {glow('sec', accent)}
     <path
@@ -48,7 +48,7 @@ export const SecurityGraphic: React.FC<GraphicProps> = ({ accent = '#a855f7', cl
   </svg>
 );
 
-export const CloudGraphic: React.FC<GraphicProps> = ({ accent = '#818cf8', className = '' }) => (
+export const CloudGraphic: React.FC<GraphicProps> = ({ accent = '#f87171', className = '' }) => (
   <svg viewBox="0 0 160 160" className={className} aria-hidden>
     {glow('cloud', accent)}
     <ellipse cx="80" cy="55" rx="45" ry="22" fill={accent} opacity="0.12" />
@@ -65,7 +65,7 @@ export const CloudGraphic: React.FC<GraphicProps> = ({ accent = '#818cf8', class
   </svg>
 );
 
-export const TypeScriptGraphic: React.FC<GraphicProps> = ({ accent = '#3b82f6', className = '' }) => (
+export const TypeScriptGraphic: React.FC<GraphicProps> = ({ accent = '#ef4444', className = '' }) => (
   <svg viewBox="0 0 120 120" className={className} aria-hidden>
     {glow('ts', accent)}
     <rect x="22" y="22" width="76" height="76" rx="8" fill={accent} fillOpacity="0.12" stroke={accent} strokeWidth="1.5" strokeOpacity="0.5" />
@@ -77,7 +77,7 @@ export const TypeScriptGraphic: React.FC<GraphicProps> = ({ accent = '#3b82f6', 
   </svg>
 );
 
-export const DevOpsGraphic: React.FC<GraphicProps> = ({ accent = '#ec4899', className = '' }) => (
+export const DevOpsGraphic: React.FC<GraphicProps> = ({ accent = '#ff5a1f', className = '' }) => (
   <svg viewBox="0 0 120 120" className={className} aria-hidden>
     {glow('devops', accent)}
     <circle cx="60" cy="60" r="28" fill="none" stroke={accent} strokeWidth="1.5" opacity="0.4" strokeDasharray="4 4" />
@@ -90,7 +90,7 @@ export const DevOpsGraphic: React.FC<GraphicProps> = ({ accent = '#ec4899', clas
   </svg>
 );
 
-export const MinecraftGraphic: React.FC<GraphicProps> = ({ accent = '#84cc16', className = '' }) => (
+export const MinecraftGraphic: React.FC<GraphicProps> = ({ accent = '#f59e0b', className = '' }) => (
   <svg viewBox="0 0 120 120" className={className} aria-hidden>
     {glow('minecraft', accent)}
     <path d="M24 52 L60 32 L96 52 L96 88 L60 108 L24 88 Z" fill={accent} opacity="0.1" stroke="url(#grad-minecraft)" strokeWidth="1.5" />
@@ -106,13 +106,13 @@ export const MinecraftGraphic: React.FC<GraphicProps> = ({ accent = '#84cc16', c
   </svg>
 );
 
-export const LinuxGraphic: React.FC<GraphicProps> = ({ accent = '#22d3ee', className = '' }) => (
+export const LinuxGraphic: React.FC<GraphicProps> = ({ accent = '#fb923c', className = '' }) => (
   <svg viewBox="0 0 120 120" className={className} aria-hidden>
     {glow('linux', accent)}
-    <rect x="18" y="28" width="84" height="64" rx="6" fill="#0a0a0f" stroke={accent} strokeWidth="1.5" opacity="0.6" />
+    <rect x="18" y="28" width="84" height="64" rx="6" fill="#0a0505" stroke={accent} strokeWidth="1.5" opacity="0.6" />
     <circle cx="28" cy="38" r="3" fill="#ef4444" opacity="0.8" />
     <circle cx="38" cy="38" r="3" fill="#eab308" opacity="0.8" />
-    <circle cx="48" cy="38" r="3" fill="#22c55e" opacity="0.8" />
+    <circle cx="48" cy="38" r="3" fill="#f87171" opacity="0.8" />
     <text x="26" y="58" fill={accent} fontSize="9" fontFamily="ui-monospace, monospace" opacity="0.85">
       $ uname -a
     </text>

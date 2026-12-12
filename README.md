@@ -4,7 +4,8 @@ A dark, animated developer portfolio built with React, TypeScript, Vite, and Tai
 
 ## Features
 
-- Animated letter-glitch background
+- Cinematic hero with staged type reveal, aurora backdrop and cursor glow
+- Tech marquee, scroll-reveal sections and magnetic buttons
 - Bento-grid knowledge section with [MagicBento](https://reactbits.dev) effects (GSAP)
 - Scroll progress bar and section-aware navbar
 - Fully configurable content — no need to dig through components to customize

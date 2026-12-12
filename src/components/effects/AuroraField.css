@@ -1,0 +1,136 @@
+.aurora-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 120% 80% at 50% -20%, #240b0e 0%, #0b0506 48%, #050303 100%);
+  --pointer-x: 50%;
+  --pointer-y: 22%;
+}
+
+.aurora-blob {
+  position: absolute;
+  border-radius: 50%;
+  will-change: transform;
+}
+
+.aurora-blob--indigo {
+  width: 58vw;
+  height: 58vw;
+  min-width: 520px;
+  min-height: 520px;
+  left: -14vw;
+  top: -18vw;
+  background: radial-gradient(circle, rgba(220, 38, 38, 0.55) 0%, rgba(220, 38, 38, 0) 68%);
+  animation: aurora-drift-a 28s ease-in-out infinite;
+}
+
+.aurora-blob--violet {
+  width: 52vw;
+  height: 52vw;
+  min-width: 460px;
+  min-height: 460px;
+  right: -12vw;
+  top: -10vw;
+  background: radial-gradient(circle, rgba(220, 38, 38, 0.45) 0%, rgba(220, 38, 38, 0) 68%);
+  animation: aurora-drift-b 34s ease-in-out infinite;
+}
+
+.aurora-blob--pink {
+  width: 46vw;
+  height: 46vw;
+  min-width: 420px;
+  min-height: 420px;
+  left: 32%;
+  top: 42vh;
+  background: radial-gradient(circle, rgba(255, 90, 31, 0.22) 0%, rgba(255, 90, 31, 0) 70%);
+  animation: aurora-drift-c 40s ease-in-out infinite;
+}
+
+.aurora-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(168, 162, 158, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168, 162, 158, 0.06) 1px, transparent 1px);
+  background-size: 72px 72px;
+  -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000 5%, transparent 72%);
+  mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000 5%, transparent 72%);
+}
+
+.aurora-cursor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 640px;
+  height: 640px;
+  margin: -320px 0 0 -320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.16) 0%, rgba(239, 68, 68, 0.05) 40%, transparent 70%);
+  opacity: 0;
+  will-change: transform;
+  transform: translate3d(50vw, 22vh, 0);
+}
+
+
+.aurora-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 75% 60% at 50% 42%, transparent 20%, rgba(5, 3, 3, 0.55) 78%, rgba(5, 3, 3, 0.92) 100%),
+    linear-gradient(180deg, rgba(5, 3, 3, 0.4) 0%, transparent 22%, transparent 82%, rgba(5, 3, 3, 0.9) 100%);
+}
+
+@media (pointer: fine) {
+  .aurora-cursor {
+    opacity: 1;
+  }
+}
+
+@keyframes aurora-drift-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6vw, 7vh, 0) scale(1.12);
+  }
+}
+
+@keyframes aurora-drift-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1.05);
+  }
+  50% {
+    transform: translate3d(-7vw, 9vh, 0) scale(0.92);
+  }
+}
+
+@keyframes aurora-drift-c {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(0.95);
+  }
+  50% {
+    transform: translate3d(-5vw, -8vh, 0) scale(1.15);
+  }
+}
+
+@keyframes aurora-grid-drift {
+  from {
+    background-position: 0 0, 0 0;
+  }
+  to {
+    background-position: 72px 72px, 72px 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob,
+  .aurora-grid {
+    animation: none;
+  }
+}

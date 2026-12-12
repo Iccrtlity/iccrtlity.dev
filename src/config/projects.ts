@@ -1,6 +1,6 @@
 import focusGardenImg from '../assets/projects/focusgarden.png';
-import omadaCraftImg from '../assets/projects/omadacraft.png';
-import spaceKeepImg from '../assets/projects/spacekeep.png';
+import omadaCraftImg from '../assets/projects/omadacraft-opt.jpg';
+import spaceKeepImg from '../assets/projects/spacekeep-opt.jpg';
 import spacekeepRpcImg from '../assets/projects/spacekeep-rpc.png';
 import type { Project } from './types';
 
@@ -8,8 +8,8 @@ export const projects: Project[] = [
   {
     id: 1,
     title: 'SpaceKeep',
-    color: 'from-indigo-600',
-    border: 'hover:border-indigo-500/40',
+    color: 'from-red-600',
+    border: 'hover:border-red-500/40',
     tag: 'Service',
     desc: 'API & Infrastructure monitoring.',
     image: spaceKeepImg,
@@ -18,8 +18,8 @@ export const projects: Project[] = [
   {
     id: 2,
     title: 'Focus Garden',
-    color: 'from-purple-600',
-    border: 'hover:border-purple-500/40',
+    color: 'from-rose-600',
+    border: 'hover:border-rose-500/40',
     tag: 'Chrome Extension',
     desc: 'Chrome extension for focus & productivity.',
     image: focusGardenImg,
@@ -30,8 +30,8 @@ export const projects: Project[] = [
   {
     id: 3,
     title: 'SpaceKeep RPC',
-    color: 'from-pink-600',
-    border: 'hover:border-pink-500/40',
+    color: 'from-orange-600',
+    border: 'hover:border-orange-500/40',
     tag: 'Discord Rich Presence',
     desc: 'Discord Rich Presence via CLI',
     image: spacekeepRpcImg,
@@ -42,8 +42,8 @@ export const projects: Project[] = [
   {
     id: 4,
     title: 'OmadaCraft Network',
-    color: 'from-cyan-600',
-    border: 'hover:border-cyan-500/40',
+    color: 'from-amber-600',
+    border: 'hover:border-amber-500/40',
     tag: 'Minecraft',
     desc: 'OmadaCraft Network is a Minecraft server network where I coded the website and maintain it. It features a variety of game modes and custom plugins.',
     image: omadaCraftImg,

@@ -1,0 +1,48 @@
+.drift {
+  width: 100%;
+  overflow: hidden;
+  padding: 4rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  user-select: none;
+}
+
+.drift__row {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  font-size: clamp(4rem, 12.5vw, 11rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+  will-change: transform;
+}
+
+.drift__word {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  padding-right: 0.35em;
+}
+
+.drift__dot {
+  width: 0.18em;
+  height: 0.18em;
+  border-radius: 50%;
+  background: #f43f5e;
+  box-shadow: 0 0 30px rgba(244, 63, 94, 0.8);
+}
+
+.drift__row--outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(252, 165, 165, 0.45);
+}
+
+.drift__row--solid {
+  background: linear-gradient(100deg, #f87171, #fb7185 45%, #fb923c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

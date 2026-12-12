@@ -27,12 +27,12 @@ export interface MagicBentoProps {
 }
 
 const defaultCardData: BentoCard[] = [
-  { color: '#120F17', title: 'Analytics', description: 'Track user behavior', label: 'Insights' },
-  { color: '#120F17', title: 'Dashboard', description: 'Centralized data view', label: 'Overview' },
-  { color: '#120F17', title: 'Collaboration', description: 'Work together seamlessly', label: 'Teamwork' },
-  { color: '#120F17', title: 'Automation', description: 'Streamline workflows', label: 'Efficiency' },
-  { color: '#120F17', title: 'Integration', description: 'Connect favorite tools', label: 'Connectivity' },
-  { color: '#120F17', title: 'Security', description: 'Enterprise-grade protection', label: 'Protection' },
+  { color: '#140a0b', title: 'Analytics', description: 'Track user behavior', label: 'Insights' },
+  { color: '#140a0b', title: 'Dashboard', description: 'Centralized data view', label: 'Overview' },
+  { color: '#140a0b', title: 'Collaboration', description: 'Work together seamlessly', label: 'Teamwork' },
+  { color: '#140a0b', title: 'Automation', description: 'Streamline workflows', label: 'Efficiency' },
+  { color: '#140a0b', title: 'Integration', description: 'Connect favorite tools', label: 'Connectivity' },
+  { color: '#140a0b', title: 'Security', description: 'Enterprise-grade protection', label: 'Protection' },
 ];
 
 const createParticleElement = (x: number, y: number, color = DEFAULT_GLOW_COLOR) => {

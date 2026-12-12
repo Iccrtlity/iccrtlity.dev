@@ -42,22 +42,22 @@ const Navbar: React.FC = () => {
       <div
         className={`navbar-shell pointer-events-auto transition-all duration-500 ${
           scrolled
-            ? 'bg-slate-950/80 shadow-[0_24px_80px_rgba(0,0,0,0.45)]'
-            : 'bg-slate-900/55 shadow-[0_18px_60px_rgba(0,0,0,0.35)]'
-        } backdrop-blur-3xl`}
+            ? 'bg-stone-950/80 shadow-[0_24px_80px_rgba(0,0,0,0.45)]'
+            : 'bg-stone-900/55 shadow-[0_18px_60px_rgba(0,0,0,0.35)]'
+        }`}
       >
         <div className="navbar-glow" aria-hidden />
         <div className="relative flex items-center justify-between gap-4 px-4 py-3.5 md:gap-6 md:px-7 md:py-4">
           <a href="#" className="group flex min-w-0 items-center gap-3.5 md:gap-4" aria-label="Home">
             <div className="relative shrink-0">
               <div
-                className="absolute -inset-1 rounded-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 opacity-40 blur-md transition-opacity duration-300 group-hover:opacity-80"
+                className="absolute -inset-1 rounded-full bg-gradient-to-r from-red-500 via-rose-500 to-orange-500 opacity-40 blur-md transition-opacity duration-300 group-hover:opacity-80"
                 aria-hidden
               />
               <img
                 src={siteConfig.avatarUrl}
                 alt={siteConfig.name}
-                className="relative h-11 w-11 rounded-full object-cover ring-2 ring-white/15 transition-all duration-300 group-hover:ring-indigo-400/60 md:h-12 md:w-12"
+                className="relative h-11 w-11 rounded-full object-cover ring-2 ring-white/15 transition-all duration-300 group-hover:ring-red-400/60 md:h-12 md:w-12"
               />
             </div>
 
@@ -65,7 +65,7 @@ const Navbar: React.FC = () => {
               <span className="truncate text-sm font-black tracking-tight text-white md:text-base">
                 {siteConfig.name}
               </span>
-              <span className="text-[9px] font-bold uppercase tracking-[0.35em] text-indigo-400/90">
+              <span className="text-[9px] font-bold uppercase tracking-[0.35em] text-red-400/90">
                 {siteConfig.tagline}
               </span>
             </div>
@@ -84,8 +84,8 @@ const Navbar: React.FC = () => {
                     isContact ? 'md:hidden' : ''
                   } ${
                     isActive
-                      ? 'navbar-link--active bg-white/8 text-white shadow-[0_0_24px_rgba(99,102,241,0.12)]'
-                      : 'text-slate-400 hover:bg-white/5 hover:text-slate-100'
+                      ? 'navbar-link--active bg-white/8 text-white shadow-[0_0_24px_rgba(239, 68, 68,0.12)]'
+                      : 'text-stone-400 hover:bg-white/5 hover:text-stone-100'
                   }`}
                 >
                   {link.label}
@@ -95,7 +95,7 @@ const Navbar: React.FC = () => {
 
             <a
               href={navCta.href}
-              className="ml-1 hidden items-center gap-2 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 px-4 py-2.5 text-[10px] font-black uppercase tracking-[0.28em] text-white shadow-[0_10px_30px_rgba(79,70,229,0.35)] transition-all hover:from-indigo-500 hover:to-purple-500 hover:shadow-[0_12px_36px_rgba(79,70,229,0.45)] md:ml-2 md:inline-flex md:px-5 md:text-[11px]"
+              className="ml-1 hidden items-center gap-2 rounded-full bg-gradient-to-r from-red-600 to-rose-600 px-4 py-2.5 text-[10px] font-black uppercase tracking-[0.28em] text-white shadow-[0_10px_30px_rgba(220, 38, 38,0.35)] transition-all hover:from-red-500 hover:to-rose-500 hover:shadow-[0_12px_36px_rgba(220, 38, 38,0.45)] md:ml-2 md:inline-flex md:px-5 md:text-[11px]"
             >
               {navCta.label}
               <span aria-hidden>→</span>

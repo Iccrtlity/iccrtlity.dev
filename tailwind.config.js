@@ -7,7 +7,27 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "#09090b",
+        background: "#050303",
+      },
+      fontFamily: {
+        sans: [
+          '"Inter Tight"',
+          'Inter',
+          'ui-sans-serif',
+          'system-ui',
+          '-apple-system',
+          '"Segoe UI"',
+          'sans-serif',
+        ],
+        display: ['"Instrument Serif"', '"Times New Roman"', 'Georgia', 'serif'],
+        mono: [
+          '"JetBrains Mono"',
+          'ui-monospace',
+          'SFMono-Regular',
+          'Menlo',
+          'Consolas',
+          'monospace',
+        ],
       },
       animation: {
         'bounce-slow': 'bounce-slow 3s ease-in-out infinite',

@@ -18,7 +18,7 @@ interface Letter {
 }
 
 const LetterGlitch: React.FC<LetterGlitchProps> = ({
-  glitchColors = ['#ff8c00', '#6366f1', '#e65100'],
+  glitchColors = ['#ff8c00', '#ef4444', '#e65100'],
   className = '',
   glitchSpeed = 50,
   centerVignette = false,
@@ -168,8 +168,8 @@ const LetterGlitch: React.FC<LetterGlitchProps> = ({
   return (
     <div className={`w-full h-full relative overflow-hidden ${className}`} style={{ backgroundColor: 'transparent' }}>
       <canvas ref={canvasRef} className="pointer-events-none block h-full w-full" />
-      {outerVignette && <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(circle, transparent 70%, #0a0a0f 100%)' }} />}
-      {centerVignette && <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(circle, rgba(10,10,15,0.7) 0%, transparent 70%)' }} />}
+      {outerVignette && <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(circle, transparent 70%, #0a0505 100%)' }} />}
+      {centerVignette && <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(circle, rgba(10, 5, 5,0.7) 0%, transparent 70%)' }} />}
     </div>
   );
 };

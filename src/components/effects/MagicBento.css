@@ -18,8 +18,8 @@
   max-width: 100%;
   padding: 1.25em;
   border-radius: 20px;
-  border: 1px solid #2f293a;
-  background: #120f17;
+  border: 1px solid #3b2327;
+  background: #140a0b;
   font-weight: 300;
   overflow: hidden;
   transition: all 0.3s ease;
@@ -175,7 +175,7 @@
 
 .magic-bento-card--border-glow:hover {
   box-shadow:
-    0 4px 20px rgba(46, 24, 78, 0.4),
+    0 4px 20px rgba(96, 10, 20, 0.4),
     0 0 30px rgba(var(--glow-color), 0.2);
 }
 
@@ -198,7 +198,7 @@
 
 .particle-container:hover {
   box-shadow:
-    0 4px 20px rgba(46, 24, 78, 0.2),
+    0 4px 20px rgba(96, 10, 20, 0.2),
     0 0 30px rgba(var(--glow-color), 0.2);
 }
 
@@ -303,7 +303,6 @@
   border-radius: 999px;
   border: 1px solid;
   background: rgba(0, 0, 0, 0.35);
-  backdrop-filter: blur(4px);
 }
 
 .magic-bento-card__detail {
